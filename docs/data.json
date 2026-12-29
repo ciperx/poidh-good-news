@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:17:53Z",
+ "generated_at": "2026-12-29T00:17:53Z",
  "count": 70,
  "sources": [
   "Good News Network",
@@ -8,6 +8,14 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "Good News Network",
+   "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+   "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+   "summary": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient\u2019s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it [\u2026] The post New Commercial CT Scanner Design Cuts Patien",
+   "published": 1798489832.0,
+   "image": null
+  },
   {
    "source": "Good News Network",
    "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
@@ -494,14 +502,6 @@
    "link": "https://www.goodnewsnetwork.org/events061219/",
    "summary": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew that the Colonists weren\u2019t going to support the American Revolutionary War without proper reason to do so, so he set out to persuade them. First [\u2026] The post Good News in History, December 19 appeared first on Go",
    "published": 1797667200.0,
-   "image": null
-  },
-  {
-   "source": "Good News Network",
-   "title": "\u2018Built by Galileo\u2019\u2013the Newly-Discovered Words Changing the History of the Telescope",
-   "link": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
-   "summary": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe. The finding comes in the form of a previously unknown, 17th-century description of a 4-lens telescope attributed to Galileo, discovered in the National Archives of Spain. [\u2026] The post \u2018Bui",
-   "published": 1797611428.0,
    "image": null
   },
   {
